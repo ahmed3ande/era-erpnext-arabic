@@ -186,9 +186,20 @@ def deployment_report() -> dict:
 		"Customer": "العميل",
 		"Opening Entry": "قيد افتتاحي",
 		"Contra Entry": "قيد تحويلات داخلية",
+		"Inter Company Journal Entry": "قيد يومية بين الشركات",
+		"Write Off Entry": "قيد شطب",
+		"Asset Disposal": "قيد استبعاد الأصول",
+		"Receivables Ageing": "أعمار ديون العملاء",
+		"BOM Browser": "مستعرض قوائم مكونات الأصناف",
+		"Add Invoice": "إضافة فاتورة",
+		"Cleared": "تمت التسوية",
+		"Posted On": "تاريخ الترحيل",
+		"Material Consumption for Manufacture": "استهلاك مواد في التصنيع",
 		"Designation": "المسمى الوظيفي",
 		"Shift Assignment": "تعيين الوردية",
 		"Salary Slip": "مفردات المرتب",
+		"Bank Details Change Request": "طلب تغيير البيانات البنكية",
+		"Employee Document": "مستند الموظف",
 	}
 	return {
 		"version": __version__,
@@ -196,6 +207,7 @@ def deployment_report() -> dict:
 		"installed_apps": apps,
 		"hrms_installed": "hrms" in apps,
 		"apps_after_era": check_overlay_precedence(),
+		"labels_ok": all(translations.get(key) == value for key, value in expected.items()),
 		"labels": {
 			key: {"expected": value, "actual": translations.get(key), "matches": translations.get(key) == value}
 			for key, value in expected.items()

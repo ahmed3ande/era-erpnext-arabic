@@ -18,15 +18,21 @@ Complete Arabic translations for **Frappe Framework**, **ERPNext**, and **HRMS**
 
 ## Coverage
 
-Measured against the current upstream `version-16` POT templates (not a stale snapshot):
+Era 0.6.0 was checked against these exact release templates. Counts include
+context-specific keys and exclude an ERPNext placeholder containing only spaces.
 
 | App | Translated | Untranslated | Fuzzy (excluded at runtime) |
 |---|---|---|---|
-| Frappe | 6,328 (100%) | 0 | 1 |
-| ERPNext | 10,181 (100%) | 0 | 11 |
-| HRMS | 2,228 (100%) | 0 | 1 |
+| Frappe 16.65.0 | 9,850 | 0 | 0 |
+| ERPNext 16.62.0 | 12,424 | 0 | 0 |
+| HRMS 16.60.3 | 2,229 | 0 | 0 |
 
-Every string in the current upstream `version-16` templates is translated. The overlay catalog additionally carries strings that upstream removed after v16 but that remain live on v15 — 19,523 unique messages in total. Untranslated strings fall back to English; nothing breaks.
+The compiled overlay contains 27,288 unique message/context pairs, including legacy
+entries, UI labels and messages found in released code outside the templates.
+Coverage means a non-empty translation is available. Product names, symbols and
+technical literals may intentionally be unchanged. Site customizations and separate
+frontends need their own checks. See [CP-07](docs/RELEASE_0_6_0.md) for two
+shared banking and recruiting labels, verification steps and limitations.
 
 ## How it works
 

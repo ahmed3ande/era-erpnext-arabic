@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.0 — Techno Era, 2026-12-13
+
+- Refresh the overlay and v16 bundles for Frappe 16.65.0, ERPNext 16.62.0 and HRMS 16.60.3.
+- Select translations and additional audit sources from Ibrahim through c1ad8ae.
+  Preserve the Egyptian review batches and the existing v15 distribution.
+- Cover customer credit, receivables ageing, BOM browsing, valuation, HR requests,
+  bank details, employee documents and the 11 previously missing fixture labels.
+- Add an offline compiled-catalog check, 17 deployment checks and documented
+  banking precedence for two shared keys. See [CP-07](docs/RELEASE_0_6_0.md).
+
 ## 0.5.1 — Techno Era, 2026-09-26
 
 - Fix live-site audit in a fresh `bench execute` process by importing the

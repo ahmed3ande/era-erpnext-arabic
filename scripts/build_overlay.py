@@ -49,6 +49,10 @@ def main():
 			if not st or not sid.strip():
 				continue
 			key = (sid, msg.context)
+			# Banking and recruiting use the same context-free keys in v16.
+			# Keep ERPNext's accounting meaning in the shared Egyptian overlay.
+			if app == "hrms" and key in seen and key in {("Cleared", None), ("Posted On", None)}:
+				continue
 			if key in seen and seen[key] == st:
 				continue
 			seen[key] = st

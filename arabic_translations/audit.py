@@ -34,14 +34,24 @@ SOURCES = [
 	("Workspace Chart", "label"),
 	("Workspace Number Card", "label"),
 	("Dashboard Chart", "chart_name"),
+	("Dashboard Chart", "empty_state_message"),
 	("Dashboard Chart Link", "chart_name"),
 	("Number Card", "label"),
 	("Dashboard", "dashboard_name"),
 	("Report", "report_name"),
 	("Module Def", "module_name"),
 	("Onboarding Step", "title"),
+	("Module Onboarding", "title"),
 	("Form Tour", "title"),
 	("Custom HTML Block", "name"),
+	# Additional v16 navigation and tooltips from Ibrahim's fixture audit.
+	("Sidebar", "title"),
+	("Sidebar Item", "label"),
+	("Dock Item", "title"),
+	("List Filter", "filter_name"),
+	("Kanban Board", "kanban_board_name"),
+	("Desktop Icon", "label"),
+	("DocType", "description"),
 ]
 
 

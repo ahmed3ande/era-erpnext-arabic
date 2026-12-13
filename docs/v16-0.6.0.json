@@ -1,0 +1,38 @@
+{
+  "apps": {
+    "frappe": {
+      "version": "16.65.0",
+      "sha256": "77597091b358e1b5f1132ee51da07c1ea561af52de9fc1600705fa074f778d6e",
+      "keys": 9850
+    },
+    "erpnext": {
+      "version": "16.62.0",
+      "sha256": "fed2d1cae830c95ecb3778400f345baeed6a60b49b38f83164b2197b14b71343",
+      "keys": 12424
+    },
+    "hrms": {
+      "version": "16.60.3",
+      "sha256": "93767a2a8220e3dbf3ca587bb56210c5b500f65e5ace4680e5f22031a8abca74",
+      "keys": 2229
+    }
+  },
+  "smoke": {
+    "Customer": "العميل",
+    "Opening Entry": "قيد افتتاحي",
+    "Contra Entry": "قيد تحويلات داخلية",
+    "Inter Company Journal Entry": "قيد يومية بين الشركات",
+    "Write Off Entry": "قيد شطب",
+    "Asset Disposal": "قيد استبعاد الأصول",
+    "Receivables Ageing": "أعمار ديون العملاء",
+    "BOM Browser": "مستعرض قوائم مكونات الأصناف",
+    "Add Invoice": "إضافة فاتورة",
+    "Cleared": "تمت التسوية",
+    "Posted On": "تاريخ الترحيل",
+    "Material Consumption for Manufacture": "استهلاك مواد في التصنيع",
+    "Designation": "المسمى الوظيفي",
+    "Shift Assignment": "تعيين الوردية",
+    "Salary Slip": "مفردات المرتب",
+    "Bank Details Change Request": "طلب تغيير البيانات البنكية",
+    "Employee Document": "مستند الموظف"
+  }
+}
